@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "en": {
+      "Aktuell sind keine Probestunden offen — neue Buchungen erscheinen hier automatisch.": "No trial lessons are currently open — new bookings will appear here automatically.",
+      "Alle Lehrkräfte": "All teachers",
+      "Alle vergangenen Probestunden sind abgehakt.": "All past trial lessons have been checked off.",
+      "Als Nächstes kommt {0} zu {1} ({2}) — insgesamt anstehend: {3}.": "Next up is {0} with {1} ({2}) — total upcoming: {3}.",
+      "Anstehend": "Upcoming",
+      "Anstehend: {0}.": "Upcoming: {0}.",
+      "Diese Woche": "This week",
+      "Keine gebuchten Probestunden in Sicht.": "No booked trial lessons in sight.",
+      "Lehrkraft": "Teacher",
+      "Nach der Probestunde noch ohne Vertrag: {0}.": "No contract yet after the trial lesson: {0}.",
+      "Noch keine stattgefundene Probestunde ohne Vertrag.": "No completed trial lessons without a contract yet.",
+      "Noch nicht abgehakt": "Not yet checked off",
+      "Noch offen zum Abhaken: {0}.": "Still to be checked off: {0}.",
+      "Ohne Vertrag": "No contract",
+      "Probestunde buchen": "Book trial lesson",
+      "Sperrzeit": "Blocked time",
+      "Vertragsquote": "Contract rate",
+      "Zeit": "Time",
+      "{0} mit Vertrag — nichts offen.": "{0} with contract — nothing open.",
+      "✓ Stattgefunden": "✓ Took place",
+      "✓ Vertrag": "✓ Contract"
+    }
+  },
+  "v": 1
+}
